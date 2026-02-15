@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Note Pad Web App</title>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <form>
+        <input type="text" placeholder="Search note by title or tag" />
+        <button id="add-btn">+ Add Note</button>
+      </form>
+      <div class="tags">
+        <span>All</span>
+        <span>Personal</span>
+        <span>Work</span>
+        <span>School</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- <div class="no-note">
+        <p>No note available. Click the button to create a note</p>
+        <button>Create a note</button>
+      </div> -->
+    </main>
+
+    <dialog>
+      <form id="noteForm">
+        <div class="header">
+          <h2>Add Note</h2>
+          <span class="close-btn">x</span>
+        </div>
+        <input type="text" id="titleEl" placeholder="Title" />
+        <textarea id="textArea" placeholder="Note descripte/content"></textarea>
+
+        <div class="tags">
+          <p>Tags</p>
+          <label for="work">
+            <input type="radio" name="radioTag" value="work" id="work" />
+            Work
+          </label>
+
+          <label for="personal">
+            <input
+              type="radio"
+              id="personal"
+              name="radioTag"
+              value="personal"
+            />
+            Personal
+          </label>
+
+          <label for="school">
+            <input type="radio" id="school" name="radioTag" value="school" />
+            School
+          </label>
+        </div>
+
+        <button>Save Note</button>
+      </form>
+    </dialog>
+  </body>
+</html>
