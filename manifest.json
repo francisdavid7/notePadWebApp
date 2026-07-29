@@ -1,0 +1,47 @@
+{
+  "id": "/",
+  "name": "Notes App",
+  "short_name": "Notes",
+  "description": "A simple notepad application for creating and managing notes.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-513x513.png",
+      "sizes": "514x514",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-513x513.png",
+      "sizes": "514x514",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshots/notepad-mobile.png",
+      "sizes": "720x1378",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Notepad application displayed on a mobile device"
+    },
+    {
+      "src": "./screenshots/notepad-desktop.png",
+      "sizes": "1280x638",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Notepad application displayed on a desktop computer"
+    }
+  ]
+}
